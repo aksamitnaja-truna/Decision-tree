@@ -1,0 +1,31 @@
+// Decision Tree
+digraph {
+	node [shape=ellipse]
+	node_0 [label="Облачность_Пасмурно < 0.50" color=lightblue shape=ellipse style=filled]
+	node_1 [label="Температура < 25.00" color=lightblue shape=ellipse style=filled]
+	node_3 [label="Температура < 19.00" color=lightblue shape=ellipse style=filled]
+	node_5 [label="Decision: Нет
+Samples: [6]" color=lightgreen shape=box style=filled]
+	node_3 -> node_5 [label=True]
+	node_6 [label="Температура < 21.50" color=lightblue shape=ellipse style=filled]
+	node_7 [label="Decision: Да
+Samples: [4, 5, 9]" color=lightgreen shape=box style=filled]
+	node_6 -> node_7 [label=True]
+	node_8 [label="Температура < 23.00" color=lightblue shape=ellipse style=filled]
+	node_9 [label="Decision: Нет
+Samples: [8, 14]" color=lightgreen shape=box style=filled]
+	node_8 -> node_9 [label=True]
+	node_10 [label="Decision: Да
+Samples: [10, 11]" color=lightgreen shape=box style=filled]
+	node_8 -> node_10 [label=False]
+	node_6 -> node_8 [label=False]
+	node_3 -> node_6 [label=False]
+	node_1 -> node_3 [label=False]
+	node_4 [label="Decision: Нет
+Samples: [1, 2]" color=lightgreen shape=box style=filled]
+	node_1 -> node_4 [label=False]
+	node_0 -> node_1 [label=False]
+	node_2 [label="Decision: Да
+Samples: [3, 7, 12, 13]" color=lightgreen shape=box style=filled]
+	node_0 -> node_2 [label=False]
+}
